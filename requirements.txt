@@ -1,1 +1,5 @@
-PLACEHOLDER
+pandas
+pyarrow
+requests
+huggingface_hub
+python-dateutil
